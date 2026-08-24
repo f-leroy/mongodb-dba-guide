@@ -108,7 +108,7 @@ la **fenêtre d'oplog** tombe en `RECOVERING` → **initial sync** complète (cf
 
 ## Validation en réel
 
-Exécuté sur **MongoDB 8.0** (mongo-lab, RS `rs0`), le **2026-08-05**. ✅ = exécuté et mesuré.
+Exécuté sur **MongoDB 8.0** (mongo-lab, RS `rs0`). ✅ = exécuté et mesuré.
 
 | Cas | Statut | Preuve |
 |---|---|---|

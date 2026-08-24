@@ -121,7 +121,7 @@ db.system.profile.find({}, {op:1, ns:1, millis:1, planSummary:1}).sort({ts:-1}).
 
 ## Validation en réel
 
-Exécuté sur **MongoDB 8.0** (mongo-lab, collection `orders` 200 000 documents), le **2026-08-05**.
+Exécuté sur **MongoDB 8.0** (mongo-lab, collection `orders` 200 000 documents).
 ✅ = exécuté et mesuré.
 
 | Cas | Statut | Preuve |

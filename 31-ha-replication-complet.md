@@ -249,8 +249,7 @@ lag > fenêtre_oplog / 2 = **P1** (le secondaire va tomber) ; fenêtre d'oplog <
 
 ## Validation en réel
 
-Exécuté sur **MongoDB 8.0** (replica set `rs0` **3 nœuds** `lab-mongo1/2/3`, auth `keyFile`), le
-**2026-08-05**. ✅ = exécuté et mesuré · 🔬 = doc/sources vérifiées, non rejoué ici.
+Exécuté sur **MongoDB 8.0** (replica set `rs0` **3 nœuds** `lab-mongo1/2/3`, auth `keyFile`). ✅ = exécuté et mesuré · 🔬 = doc/sources vérifiées, non rejoué ici.
 
 | Cas | Statut | Preuve |
 |---|---|---|

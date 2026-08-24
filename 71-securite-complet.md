@@ -58,7 +58,7 @@ db.getSiblingDB("shop").createUser({user:"app", pwd:"...",
 db.getSiblingDB("admin").createRole({role:"orders_ro",
   privileges:[{resource:{db:"shop",collection:"orders"}, actions:["find"]}], roles:[]});
 ```
-> ✅ **Prouvé en réel** dans le lab certifié `mongodb-lab` (2026-08-04) : **auth enforced** + **moindre
+> ✅ **Prouvé en réel** dans le lab certifié `mongodb-lab` : **auth enforced** + **moindre
 > privilège** — un user `app` limité à `readWrite` sur une base, actions admin **refusées**. (Le lab de test
 > courant est volontairement ouvert.)
 
@@ -114,12 +114,12 @@ auditLog:
 
 ## Validation en réel
 
-État sur **MongoDB 8.0** au **2026-08-05**. ✅ = exécuté · 🔬 = doc/config vérifiée · 📌 = prouvé dans un lab dédié.
+État sur **MongoDB 8.0**. ✅ = exécuté · 🔬 = doc/config vérifiée · 📌 = prouvé dans un lab dédié.
 
 | Cas | Statut | Preuve |
 |---|---|---|
 | Posture d'auth (lab courant) | ✅ | `connectionStatus` → **auth non forcée** sur le lab ouvert (rappel du piège n°1) |
-| **Auth enforced + RBAC moindre privilège** | 📌 | **prouvé en réel** dans `mongodb-lab` (2026-08-04) : user `app` limité, actions admin refusées |
+| **Auth enforced + RBAC moindre privilège** | 📌 | **prouvé en réel** dans `mongodb-lab` : user `app` limité, actions admin refusées |
 | keyFile (auth interne cluster) | ✅ | utilisé pour le RS 3 nœuds (cf [31-ha-replication](31-ha-replication-complet.md)) |
 | TLS `requireTLS` | 🔬 | config vérifiée (non activée sur le lab de test) |
 | Chiffrement au repos / champ (CSFLE/QE) | 🔬 | Enterprise / côté client — documenté |
